@@ -9,8 +9,7 @@ This is my very first keyboard! I have designed it so that you can have 6 config
 
 This was my first time making a PCB and writting firmware. Even though I already have experience with CAD, I did learn a few new things while making this.
 
-NOTE: This project is still in active development as I still haven't made it in real life. Also, The firmware is complete, but support for vial is still in the works. Thus, `vial.json` won't work.
-
+NOTE: This project is still in active development. I have made it in real life. But, my designed case had some flaws, so the joystick won't fit in it. Also, The firmware is complete, but joystick support wasn't implemented since it didn't fit into the case.
 PCB:
 <img width="1628" height="872" alt="image" src="https://github.com/user-attachments/assets/b766f12a-5322-4ae8-9c56-eed8a544a815" />
 
