@@ -11,7 +11,11 @@ This was my first time making a PCB and writting firmware. Even though I already
 
 There were a few issues that I realized while physically building the keyboard. First of all, I noticed that I had accidentally flipped the pin positions for the joystick and as such, was unable to connect the joystick module in there. I later fixed it in the PCB file, along with positioning it correctly. Afterwards, I found out that in order to insert keycaps on the MX switches, I need to push them below what I had initially expected. As such, they wouldn't go on the switches if I use the top cover plate. So I had to also remove that from my physical Build. I later fixed the top cover in Onshape, and now it should hopefully work if used. I also then realized that my firmware actually didn't support the joystick module on the Raspberry Pi Pico, and I needed to manually add support to it. But I didn't do that since I couldn't get the joystick connected in the first place.
 
+This is my first case design
 ![Keyboard](photos/photo%2012.png)
+
+This is my case design after fixing it
+![Keyboard](photos/photo%2014.png)
 
 
 PCB:
