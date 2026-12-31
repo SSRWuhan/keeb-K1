@@ -19,10 +19,10 @@ This is my case design after fixing it
 
 
 PCB:
-<img width="1628" height="872" alt="image" src="https://github.com/user-attachments/assets/b766f12a-5322-4ae8-9c56-eed8a544a815" />
+<img width="1629" height="877" alt="PCB" src="https://github.com/user-attachments/assets/3d9e03f3-102b-4787-8c5b-4f14736db51f" />
 
 Schematic:
-<img width="1207" height="654" alt="image" src="https://github.com/user-attachments/assets/96691f26-994d-4c88-953a-9ec4da5d77c3" />
+<img width="1207" height="654" alt="Schematic" src="https://github.com/user-attachments/assets/96691f26-994d-4c88-953a-9ec4da5d77c3" />
 
 Please check the attached BOM.csv file in the repo.
 
