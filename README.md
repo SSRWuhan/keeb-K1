@@ -1,7 +1,7 @@
 # keeb-K1
 This is my keyboard design for the KEEB program from Hack Club.
 
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/<OWNER>/<REPOSITORY>/tree/main/pcb)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/SSRWuhan/keeb-K1/tree/main/PCB)
 
 <img width="1128" height="577" alt="keyboard" src="https://github.com/user-attachments/assets/9512c976-f118-4e0b-b51c-ddb026b79cab" />
 
