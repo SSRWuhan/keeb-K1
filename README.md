@@ -11,6 +11,8 @@ This was my first time making a PCB and writing firmware. Even though I already 
 
 There were a few issues that I realized while physically building the keyboard. First of all, I noticed that I had accidentally flipped the pin positions for the joystick and as such, was unable to connect the joystick module in there. I later fixed it in the PCB file, along with positioning it correctly, for this I just placed my module on the board and measured the error in positioning. Afterwards, I found out that in order to insert keycaps on the MX switches, I need to push them below what I had initially expected. As such, they wouldn't go on the switches if I use the top cover plate. So I had to also remove that from my physical Build. I later fixed the top cover in Onshape, and now it should hopefully work if used. I just removed the parts that covered the MX switches. I also then realized that my firmware actually didn't support the joystick module on the Raspberry Pi Pico, and I needed to manually add support to it. But I didn't do that since I couldn't get the joystick connected in the first place. I also don't have a stabilizer for the spacebar since that part is not avaliable in my local area. I wanted to get that from Daraz at first, but they ran out of that part.
 
+As of now, most of my keyboard works. All the keys work, along with Vial support. The only things missing are the top part of the case, a stabilizer and the joystick.
+
 This is my first case design
 ![Keyboard](photos/photo%2012.png)
 
