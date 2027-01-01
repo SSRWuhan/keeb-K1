@@ -16,6 +16,7 @@ This is my first case design
 
 This is my case design after fixing it
 ![Keyboard](photos/photo%2014.png)
+(Honestly, I really like this new design 😃)
 
 
 PCB:
